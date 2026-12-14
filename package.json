@@ -22,7 +22,7 @@
   },
   "repository": "github:SideCodeIO/sonoff-server",
   "devDependencies": {
-    "nodemon": "^1.18.10"
+    "nodemon": "^3.1.14"
   },
   "keywords": [
     "sonoff",
